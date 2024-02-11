@@ -10,15 +10,15 @@ Treat Marvin's URDF as de-facto standard.
 - NO ABSOLUTE PATHS! Everything should be included relatively using ```$(find packagename)```
 
 ### Code reuse
-- Reuse code as much as possible! This reduces the amount of work needed for set up. For example, instead of defining your own inertia property, inertia.xacro already have premade inertia blocks for common shapes
-- Similarly, if you think that a certain part of the code can be reused, try turning it into a xacro block
+- Reuse code as much as possible! This reduces the amount of work needed for set up. For example, instead of defining your own inertia property, inertia.xacro already have premade inertia macros for common shapes
+- Similarly, if you think that a certain part of the code can be reused, try turning it into a xacro macro
 
-### Xacro block
-- Blocks should be placed in their respective files
-- Xacro blocks should have the following parameters:
+### Xacro macros
+- Macros should be placed in their respective files
+- Macros should have the following parameters:
   - parent: the name of the link it is connected to
   - *joint_origin: the location of the joint relative to the parent
-- When creating a new block, think about where the mounting point should be that would make the most sense (ex. LiDAR's mounting point should be at the bottom). Create ```${name}_link``` and ```${name}_base_link``` to separate the object origin and the mounting origin
+- When creating a new macro, think about where the mounting point should be that would make the most sense (ex. LiDAR's mounting point should be at the bottom). Create ```${name}_link``` and ```${name}_base_link``` to separate the object origin and the mounting origin
 
 ## Package Dependency
 - If there is a package that needs to be added as a dependency, here are the two ways to add it:
