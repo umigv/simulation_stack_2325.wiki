@@ -1,9 +1,9 @@
-[WIP]
+This guide shows you how to set up a URDF file from a physical robot 
 
-[Measure]
+## Measurement Collection
 
-[Compute offset]
+## Offset Calculation
 
-[Make URDF]
+## Make URDF
 
-[Robot constants]
+## Sensor Constants
