@@ -4,7 +4,7 @@ This guide shows you how to set up a URDF file from a physical robot. When creat
 First, break the robot down into its major components. This usually includes the chassis body, wheels, casters, and the individual sensors. Approximate each part as basic geometric shapes (sphere, cylinder, box). 
 
 ## Measurement Collection
-The next step is to measure the dimensions and offset of each robot components. This can either be done physically with a tape measure or by measuring the CAD provided by the platform team. I recommend creating a sketch in Solidworks to record all of these data, as shown below.
+The next step is to measure the dimensions and offset of each robot components. This can either be done physically with a tape measure or by measuring the CAD provided by the platform team. I recommend creating a sketch in Solidworks to record all of these data, as shown below.  
 <img src="https://github.com/umigv/simulation_stack/assets/71594512/21341724-31cd-4b93-93ba-56da728cf437" width=36% height=36%>
 <img src="https://github.com/umigv/simulation_stack/assets/71594512/c6ff473c-74fc-4ac3-95e8-19411e3750a3" width=50% height=50%>
 
