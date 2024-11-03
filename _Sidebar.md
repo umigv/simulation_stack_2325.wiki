@@ -3,4 +3,5 @@
 - [URDF Format](https://github.com/umigv/simulation_stack/wiki/URDF-Format)  
 - [Setting Up the Robot Model](https://github.com/umigv/simulation_stack/wiki/Setting-Up-the-Robot-Model)  
 - [Creating Custom RViz Configs](https://github.com/umigv/simulation_stack/wiki/Creating-Custom-RViz-Configs)  
+- [Modifying "the World"](https://github.com/umigv/simulation_stack/wiki/How-to-Create-Modify-Worlds,-Models,-and-Materials)
 - [Style and Contribution Guidelines](https://github.com/umigv/simulation_stack/wiki/Style-and-Contribution-Guidelines)  
